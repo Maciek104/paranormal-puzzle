@@ -211,10 +211,9 @@ function formatTime(seconds) {
 
 function showWinMessage(time) {
     const background = document.getElementById("win-background");
-    const box = document.getElementById("win-message");
-    const text = document.getElementById("win-text");
+    const timeText = document.getElementById("win-time");
 
-    text.textContent = `Brawo! Układanka ukończona w czasie ${time}`;
+    timeText.textContent = time;
     background.classList.remove("hidden");
 }
 

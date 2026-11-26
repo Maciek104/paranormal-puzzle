@@ -1,0 +1,19 @@
+{
+    "title": "Paranormal Puzzle",
+    "languageSwitcher": "Choose language",
+    "languagePolish": "Polish",
+    "languageEnglish": "English",
+    "polishFlag": "Flag of Poland",
+    "englishFlag": "Flag of the United Kingdom",
+    "image001Caption": "What is this for?",
+    "image002Caption": "Is someone there?",
+    "image003Caption": "A cemetery puzzle...",
+    "image004Caption": "We found evidence!",
+    "image005Caption": "Is it the black mirror!?",
+    "uploadCaption": "Add your own puzzle...",
+    "puzzleHeading": "Puzzle",
+    "boardHeading": "Board",
+    "winMessage": "Congratulations! You completed the puzzle in",
+    "copyright": "All rights reserved.",
+    "projectAuthor": "Designed and built by"
+}

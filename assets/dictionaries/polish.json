@@ -1,0 +1,19 @@
+{
+    "title": "Paranormal Puzzle",
+    "languageSwitcher": "Wybierz język",
+    "languagePolish": "Polski",
+    "languageEnglish": "Angielski",
+    "polishFlag": "Flaga Polski",
+    "englishFlag": "Flaga Wielkiej Brytanii",
+    "image001Caption": "Do czego to służy?",
+    "image002Caption": "Czy ktoś tam jest?",
+    "image003Caption": "Cmentarna układanka...",
+    "image004Caption": "Znaleźliśmy dowód!",
+    "image005Caption": "Czy to czarne lustro!?",
+    "uploadCaption": "Dodaj swoje puzzle...",
+    "puzzleHeading": "Układanka",
+    "boardHeading": "Plansza",
+    "winMessage": "Brawo! Udało Ci się ułożyć puzzle w czasie",
+    "copyright": "Wszelkie prawa zastrzeżone.",
+    "projectAuthor": "Projekt i wykonanie"
+}

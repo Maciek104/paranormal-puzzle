@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,48 +10,58 @@
 
 <body>
     <header>
-        <h1>Paranormal Puzzle</h1>
+        <div class="header-content">
+            <h1>Paranormal Puzzle</h1>
+            <div class="language-switcher" aria-label="Choose language" data-i18n-aria-label="languageSwitcher">
+                <button class="language-button" type="button" aria-label="Polish" aria-pressed="false" data-language="polish" data-i18n-aria-label="languagePolish">
+                    <img src="assets/flags/poland.jpg" alt="Flag of Poland" data-i18n-alt="polishFlag">
+                </button>
+                <button class="language-button" type="button" aria-label="English" aria-pressed="true" data-language="english" data-i18n-aria-label="languageEnglish">
+                    <img src="assets/flags/uk.jpg" alt="Flag of the United Kingdom" data-i18n-alt="englishFlag">
+                </button>
+            </div>
+        </div>
     </header>
     <div class="gradient-top"></div>
 
     <section class="polaroid-container">
         <div class="polaroid" data-img="assets/images/image_001.jpg">
             <img src="assets/images/image_001.jpg" alt="Polaroid">
-            <p>Do czego to służy?</p>
+            <p data-i18n="image001Caption">What is this for?</p>
         </div>
         <div class="polaroid" data-img="assets/images/image_002.jpg">
             <img src="assets/images/image_002.jpg" alt="Polaroid">
-            <p>Czy ktoś tam jest?</p>
+            <p data-i18n="image002Caption">Is someone there?</p>
         </div>
         <div class="polaroid" data-img="assets/images/image_003.jpg">
             <img src="assets/images/image_003.jpg" alt="Polaroid">
-            <p>Cmentarna układanka...</p>
+            <p data-i18n="image003Caption">A cemetery puzzle...</p>
         </div>
         <div class="polaroid" data-img="assets/images/image_004.jpg">
             <img src="assets/images/image_004.jpg" alt="Polaroid">
-            <p>Znaleźliśmy dowód!</p>
+            <p data-i18n="image004Caption">We found evidence!</p>
         </div>
         <div class="polaroid" data-img="assets/images/image_005.jpg">
             <img src="assets/images/image_005.jpg" alt="Polaroid">
-            <p>Czy to czarne lustro!?</p>
+            <p data-i18n="image005Caption">Is this the black mirror!?</p>
         </div>
         <div class="upload-polaroid">
             <div id="dropZone">
                 <div class="plus">+</div>
             </div>
-            <p>Dodaj swoje puzzle...</p>
+            <p data-i18n="uploadCaption">Add your own puzzle...</p>
         </div>
     </section>
 
     <section class="row-boards">
         <section class="board-section">
-            <h2>Układanka</h2>
+            <h2 data-i18n="puzzleHeading">Puzzle</h2>
             <div id="puzzle"></div>
         </section>
 
         <section class="board-section">
             <div class="row">
-                <h2>Plansza</h2>
+                <h2 data-i18n="boardHeading">Board</h2>
                 <div id="timer">0:00</div>
             </div>
             <div id="board"></div>
@@ -61,18 +71,19 @@
     <section id="win-background" class="hidden">
         <div id="win-message">
             <button id="win-button"><img src="assets/icons/close.svg" alt="X"></button>
-            <div id="win-text">Brawo! Udało Ci się ułożyć puzzle!</div>
+            <div id="win-text"><span data-i18n="winMessage">Congratulations! You completed the puzzle in</span> <span id="win-time"></span></div>
         </div>
     </section>
 
     <div class="gradient-bottom"></div>
     <footer>
-        <p>© 2026 Paranormal Puzzle. Wszelkie prawa zastrzeżone.</p>
-        <p>Projekt i wykonanie: Maciek104</p>
+        <p>© 2026 Paranormal Puzzle. <span data-i18n="copyright">All rights reserved.</span></p>
+        <p><span data-i18n="projectAuthor">Designed and built by</span>: Maciek104</p>
     </footer>
 </body>
 
 <script src="scripts/puzzle_engine.js"></script>
 <script src="scripts/upload_image.js"></script>
+<script src="scripts/language.js"></script>
 
 </html>

@@ -1,50 +1,28 @@
 # 👻 Paranormal Puzzle
 
-**Paranormal Puzzle** to gra logiczna typu sliding/drag puzzle w układzie 4x4, w której gracz wybiera jedno z mrocznych zdjęć i próbuje odtworzyć je z losowo pomieszanych fragmentów.
+Paranormal Puzzle is a browser-based 4×4 image puzzle with a paranormal, vintage-photo aesthetic. Choose one of the eerie images or upload your own, then arrange the shuffled pieces to complete the picture.
 
-Gra łączy prostą mechanikę układanki z klimatem paranormalnym i lekkim stylem horroru.
+## 🚀 Technologies
 
----
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
-## 🧩 Funkcje
+Built with vanilla HTML, CSS, and JavaScript. No package installation or build step is required.
 
-- 🖼️ Wybór jednego z kilku klimatycznych, „paranormalnych” obrazów  
-- 🔳 Możliwość załadowania własnego obrazu do gry
-- 🔀 Losowe tasowanie fragmentów układanki przy każdej rozgrywce  
-- 🖱️ Mechanika drag & drop (przeciąganie elementów na planszę)  
-- ⏱️ Timer mierzący czas ukończenia układanki  
-- ✅ Automatyczne sprawdzanie poprawności ułożenia  
-- 🪟 Okno wygranej z czasem ukończenia  
-- 📱 Podstawowa responsywność interfejsu  
+## 🛠️ Features
 
----
+- **Image puzzles** — choose from five included images or upload a custom image.
+- **Drag and drop** — arrange the shuffled pieces on the 4×4 board.
+- **Game timer** — track how long it takes to complete a puzzle.
+- **Completion dialog** — see your completion time when all pieces are in the correct positions.
+- **English and Polish interface** — English is selected by default; switch languages using the flag buttons in the header.
+- **Responsive haunted-house theme** — vintage typography, polaroid-style images, and paper-like boards.
 
-## 🎮 Styl gry
+> **Note:** Game progress and uploaded images are kept in memory only. They are cleared when the page is reloaded or closed.
 
-Projekt utrzymany jest w klimacie:
-- starych zdjęć
-- lekkiego horroru / paranormalnych motywów
-- „analogowego” stylu UI (polaroidy, papierowe elementy)
+## 👨‍💻 Author
 
----
+**Maciej Stępień**
 
-## 🛠️ Technologie
-
-- HTML5  
-- CSS3  
-- Vanilla JavaScript  
-
----
-
-## 🚀 Możliwe rozszerzenia (future ideas)
-
-- zapis najlepszych czasów (localStorage)
-- więcej poziomów trudności (5x5, 6x6)
-- efekty dźwiękowe / VHS noise
-- tryb „hardcore” z ograniczonym czasem
-
----
-
-## 👨‍💻 Autor
-
-**Maciek104**
+- GitHub: [@Maciek104](https://github.com/Maciek104)
